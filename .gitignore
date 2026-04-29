@@ -21,5 +21,13 @@ Thumbs.db
 
 # Test in/out
 *_white.png
+*_black.png
+*_beige.png
+*_navy.png
+*_mint.jpg
+test.jpg
+test_batch/
+test_batch_out/
 output/
 out/
+005.png
